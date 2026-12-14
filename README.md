@@ -1,4 +1,4 @@
-# Hi, I'm Aakashdeep Rohilla 👋
+# Hi, I'm Aakashdeep Rohilla
 
 **MSc Applied Artificial Intelligence | University of Warwick, UK**  
 **Full-Stack Software Engineer | Applied AI & Machine Learning**
@@ -45,7 +45,7 @@ Research investigating whether environmental sounds can be recognised accurately
 - Developed an environmental sound classification framework using a neural encoder and vector-quantised bottleneck.
 - Achieved **0.746 macro-F1** on UrbanSound8K under the official 10-fold cross-validation protocol.
 - Investigated adversarial learning, gradient reversal, and speech-recovery attacks to evaluate the balance between acoustic utility and speech privacy.
-- Awarded **75% (Distinction)** for the MSc dissertation.
+- Awarded **Distinction** for the MSc dissertation.
 
 **Repository:** [edbr1-sound-privacy](https://github.com/adrohilla99/edbr1-sound-privacy)
 
