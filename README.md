@@ -11,7 +11,7 @@ My interests lie at the intersection of **machine learning, privacy-preserving A
 
 ## About Me
 
-- 🎓 **MSc Applied Artificial Intelligence**, University of Warwick — 73.5% calculated overall average (Distinction); dissertation awarded 75% (Distinction).
+- 🎓 **MSc Applied Artificial Intelligence**, University of Warwick — awarded Distinction.
 - 💼 **Former Associate Full Stack Developer at Emerson Electric**, with nearly two years of experience developing enterprise applications, REST APIs, and database-backed services.
 - 🔬 **AI Research:** Investigated privacy-preserving environmental sound classification using PyTorch, vector quantisation, and adversarial learning.
 - 🧠 **Applied ML:** Developed projects involving predictive maintenance, conversational AI, model evaluation, and explainable machine learning.
