@@ -98,11 +98,6 @@ Worked in the Measurement Solutions division on enterprise software for industri
 - Worked with PostgreSQL and Azure Cosmos DB for application data management.
 - Contributed to modernising application modules from Django to a MERN-stack architecture while maintaining existing production functionality.
 
-### Dhillon Fabricators & Engineers | AI Engineering Intern
-*March 2025 – August 2025*
-
-Prototyped machine learning solutions for industrial predictive maintenance and sensor-health monitoring using Python, scikit-learn, and XGBoost.
-
 ---
 
 ## Research Interests
